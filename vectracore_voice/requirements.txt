@@ -1,0 +1,9 @@
+twilio
+google-cloud-speech
+google-cloud-texttospeech
+openai
+python-dotenv
+flask
+requests
+pydub
+simpleaudio

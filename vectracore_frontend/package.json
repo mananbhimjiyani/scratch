@@ -1,0 +1,24 @@
+{
+    "name": "vectracore-dashboard",
+    "version": "1.0.0",
+    "private": true,
+    "dependencies": {
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "plotly.js": "^2.27.0",
+        "react-plotly.js": "^2.6.0",
+        "axios": "^1.6.2",
+        "lucide-react": "^0.292.0"
+    },
+    "devDependencies": {
+        "tailwindcss": "^3.3.0",
+        "typescript": "^5.0.0",
+        "@types/react": "^18.2.0",
+        "@types/react-dom": "^18.2.0",
+        "vite": "^5.0.0"
+    },
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc && vite build"
+    }
+}

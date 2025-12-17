@@ -1,0 +1,7 @@
+bertopic
+neo4j
+pandas
+numpy
+spacy
+pydantic
+python-dotenv
